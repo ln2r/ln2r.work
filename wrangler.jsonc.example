@@ -1,0 +1,22 @@
+// Copy this file to `wrangler.jsonc` and fill in real values.
+// `wrangler.jsonc` itself is gitignored, so real credentials stay out of git.
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "homepage",
+    "compatibility_date": "2025-11-25",
+    "observability": {
+        "enabled": true,
+    },
+    "main": ".svelte-kit/cloudflare/_worker.js",
+    "compatibility_flags": ["nodejs_als"],
+    "assets": {
+        "binding": "ASSETS",
+        "directory": ".svelte-kit/cloudflare",
+    },
+    "vars": {
+        // Base URL of the backend API.
+        "PUBLIC_API_BASE": "https://api.example.com",
+        // GitHub OAuth App client ID.
+        "SECRET_GITHUB_CLIENT_ID": "<github-oauth-client-id>",
+    },
+}
